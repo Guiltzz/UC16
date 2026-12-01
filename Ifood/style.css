@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #111111;
+  font-family: Arial, sans-serif;
+}
+
+
+
+.container {
+  background-color: #0a0a0a;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.logo {
+  height: 40px;
+  width: auto;
+  margin-right: 30px;
+  transform: translateY(20.5%);
+}
+
+.btn {
+  background-color: #ea1d2c;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.conta {
+  color: #ea1d2c;
+  text-decoration: none;
+  margin-right: 16px;
+  margin-left: auto;
+}
+
+.itens {
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 30px;
+}
+
+.destaque {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 16px;
+}
+
+.lanche {
+  position: relative;
+  width: 100%;
+  max-width: 360px;
+  background-color: #1c1c1c;
+  border-radius: 16px;
+  padding: 32px 24px 24px;
+  text-align: center;
+  color: #ffffff;
+  box-shadow: 0px 0px 10px rgb(59, 59, 59);
+}
+
+
+.lanche-foto {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+
+.lanche-nome {
+  margin: 16px 0 8px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.lanche-desc {
+  margin: 0 0 20px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #b5b5b5;
+}
+
+.preco {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.preco-antigo {
+  color: #8a8a8a;
+  text-decoration: line-through;
+}
+
+.preco-novo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #0ba819;
+}
+
+.btn-comprar {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+}
