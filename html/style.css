@@ -1,0 +1,28 @@
+h1 {
+    color: rgb(26, 155, 0);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: black;
+}   
+
+button {
+    font-size: 20px;
+    background-color: rgb(16, 196, 0);
+    padding: 10px 30px;
+    border-radius: 5px;
+    border: none;
+    box-shadow: 0px 0px 30px rgb(61, 167, 0)
+}
+
+p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:rgb(0, 248, 21) ;
+    font-size: 30px;
+}
+
+img{
+    width: 200px;
+    height: 200px;
+}
